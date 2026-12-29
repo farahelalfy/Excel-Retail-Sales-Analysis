@@ -38,10 +38,9 @@ The project uses multiple related tables:
 Power Pivot was used to build the Data Model and establish relationships between the tables.
 
 ### Data Model Preview
+(https://github.com/farahelalfy/Excel-Retail-Sales-Analysis/blob/main/Dashboard-Screenshots/DataModel.png)
 
-[View Data Model Image](https://github.com/farahelalfy/Excel-Retail-Sales-Analysis/blob/main/Dashboard-Screenshots/DataModel.png)
-
-![Power Pivot Data Model](Dashboard-Screenshots/DataModel.png)
+(Dashboard-Screenshots/DataModel.png)
 
 ## Key Performance Indicators (KPIs)
 
